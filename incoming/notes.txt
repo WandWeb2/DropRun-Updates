@@ -1,0 +1,1 @@
+No more pointless early check-ins: DropRun only asks when a drop would be 10+ minutes early, and offers a time you can actually make.
