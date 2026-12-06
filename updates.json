@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 181,
-    "versionName": "2.0.79",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.79/DropRun-2.0.79.apk",
-    "sha256": "2fe70c46ecc6eb63ab5870abe8d6f9350476e9e7f2a89febb14bee98fad306ca",
-    "notes": "The digging slider is stronger: each position now gives a different route. New runs start at Faster run."
+    "versionCode": 182,
+    "versionName": "2.0.80",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.80/DropRun-2.0.80.apk",
+    "sha256": "c285122924efe5811f4b93176bb4d16f0e22f61dba0e99c54bda34c19c7f0128",
+    "notes": "No more pointless early check-ins: DropRun only asks when a drop would be 10+ minutes early, and offers a time you can actually make."
   },
   "maps": [
     {
