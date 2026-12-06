@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 176,
-    "versionName": "2.0.74",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.74/DropRun-2.0.74.apk",
-    "sha256": "0b40ad82ea324b46cc8bf360e4fb06f86f085e22156837e23463c216c7267a89",
-    "notes": "Weather warnings now include thunderstorms, fog or low visibility and strong wind gusts, spoken at the start and when they arrive or clear. The address and notes line is now read as close to arrival as possible without overlapping Maps."
+    "versionCode": 178,
+    "versionName": "2.0.76",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.76/DropRun-2.0.76.apk",
+    "sha256": "535fbd9805ff6b1860a4dea23231098fc576d0103d9e22dff820669e47ce6a48",
+    "notes": "Digging slider (less digging / faster run). No more crate counts, planned breaks or late-allowance choices. Shorter setup, tidier Home and Settings. Updates resume where they stopped."
   },
   "maps": [
     {
