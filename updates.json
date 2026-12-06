@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 172,
-    "versionName": "2.0.70",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.70/DropRun-2.0.70.apk",
-    "sha256": "db321b97e516d5d6b123fe01c3144ab66662373536afda53c323466f635d4897",
-    "notes": "The route-found screen now says how DropRun's route compares with sheet order, with Use sheet order as the main button when it's simpler. Steadier layout and no scroll flicker during the route search."
+    "versionCode": 174,
+    "versionName": "2.0.72",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.72/DropRun-2.0.72.apk",
+    "sha256": "da55531aa33f66b397ca19dce8430cc3e2dfabbf5cac2b28032cf5bbf511c94d",
+    "notes": "Fix: saved (known precise) locations now navigate to the exact spot, not the suburb. Android Auto was sending the address as a label alongside the coordinates, and Maps looked the words up instead. Also adds digging time to the route summary."
   },
   "maps": [
     {
