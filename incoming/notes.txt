@@ -1,1 +1,0 @@
-The digging slider is stronger: each position now gives a different route. New runs start at Faster run.

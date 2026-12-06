@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 180,
-    "versionName": "2.0.78",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.78/DropRun-2.0.78.apk",
-    "sha256": "80bd168a82cba99fa4aa8a16a3bc1d691a12972848f46decaae265b8f54ea444",
-    "notes": "The digging slider now changes the run times live as you drag it. Let go and that route is kept, with no re-plan."
+    "versionCode": 181,
+    "versionName": "2.0.79",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.79/DropRun-2.0.79.apk",
+    "sha256": "2fe70c46ecc6eb63ab5870abe8d6f9350476e9e7f2a89febb14bee98fad306ca",
+    "notes": "The digging slider is stronger: each position now gives a different route. New runs start at Faster run."
   },
   "maps": [
     {
