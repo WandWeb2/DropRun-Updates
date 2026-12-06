@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 174,
-    "versionName": "2.0.72",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.72/DropRun-2.0.72.apk",
-    "sha256": "da55531aa33f66b397ca19dce8430cc3e2dfabbf5cac2b28032cf5bbf511c94d",
-    "notes": "Fix: saved (known precise) locations now navigate to the exact spot, not the suburb. Android Auto was sending the address as a label alongside the coordinates, and Maps looked the words up instead. Also adds digging time to the route summary."
+    "versionCode": 176,
+    "versionName": "2.0.74",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.74/DropRun-2.0.74.apk",
+    "sha256": "0b40ad82ea324b46cc8bf360e4fb06f86f085e22156837e23463c216c7267a89",
+    "notes": "Weather warnings now include thunderstorms, fog or low visibility and strong wind gusts, spoken at the start and when they arrive or clear. The address and notes line is now read as close to arrival as possible without overlapping Maps."
   },
   "maps": [
     {

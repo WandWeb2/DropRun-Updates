@@ -1,1 +1,0 @@
-Weather warnings now include thunderstorms, fog or low visibility and strong wind gusts, spoken at the start and when they arrive or clear. The address and notes line is now read as close to arrival as possible without overlapping Maps.
