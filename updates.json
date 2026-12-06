@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 178,
-    "versionName": "2.0.76",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.76/DropRun-2.0.76.apk",
-    "sha256": "535fbd9805ff6b1860a4dea23231098fc576d0103d9e22dff820669e47ce6a48",
-    "notes": "Digging slider (less digging / faster run). No more crate counts, planned breaks or late-allowance choices. Shorter setup, tidier Home and Settings. Updates resume where they stopped."
+    "versionCode": 179,
+    "versionName": "2.0.77",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.77/DropRun-2.0.77.apk",
+    "sha256": "11ac0c5384fc21c972abc48fcc82d6284c7d315b97711abaf80be59c64fcb93e",
+    "notes": "Each run now starts fully optimised (sheet-order mode no longer carries over). Explains when sheet order and DropRun get home at different times on the same roads."
   },
   "maps": [
     {
