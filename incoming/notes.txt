@@ -1,0 +1,1 @@
+Each run now starts fully optimised (sheet-order mode no longer carries over). Explains when sheet order and DropRun get home at different times on the same roads.
