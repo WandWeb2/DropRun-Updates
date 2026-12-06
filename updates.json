@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 179,
-    "versionName": "2.0.77",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.77/DropRun-2.0.77.apk",
-    "sha256": "11ac0c5384fc21c972abc48fcc82d6284c7d315b97711abaf80be59c64fcb93e",
-    "notes": "Each run now starts fully optimised (sheet-order mode no longer carries over). Explains when sheet order and DropRun get home at different times on the same roads."
+    "versionCode": 180,
+    "versionName": "2.0.78",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.78/DropRun-2.0.78.apk",
+    "sha256": "80bd168a82cba99fa4aa8a16a3bc1d691a12972848f46decaae265b8f54ea444",
+    "notes": "The digging slider now changes the run times live as you drag it. Let go and that route is kept, with no re-plan."
   },
   "maps": [
     {

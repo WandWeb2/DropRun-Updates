@@ -1,1 +1,0 @@
-The digging slider now changes the run times live as you drag it. Let go and that route is kept, with no re-plan.
