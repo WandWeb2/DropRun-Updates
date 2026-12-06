@@ -1,0 +1,1 @@
+Fix: saved (known precise) locations now navigate to the exact spot, not the suburb. Android Auto was sending the address as a label alongside the coordinates, and Maps looked the words up instead. Also adds digging time to the route summary.
