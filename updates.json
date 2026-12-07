@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 185,
-    "versionName": "2.0.83",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.83/DropRun-2.0.83.apk",
-    "sha256": "2ca64fd919ecb46feac4cd695756965b9810e84caf22edbb630258773f4c7174",
-    "notes": "Fixes Forget saved spots getting stuck on 'Finding addresses on the map'."
+    "versionCode": 189,
+    "versionName": "2.0.87",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.87/DropRun-2.0.87.apk",
+    "sha256": "fbb3ec65ee9508dd70ffb1947ae227f31e410b473cabf5016e753ba82c31809b",
+    "notes": "No more delivery windows: the scan only reads addresses, so the plan is pure route optimisation. Delivered has a 30-second Undo and waits until you've stopped for 5 seconds. DropRun learns each driveway entrance and navigates to it. New: weekly summary, suburb order, optional Avoid U-turns, Low glare theme, slow-address list. Screen stays on only while charging. Smaller download."
   },
   "maps": [
     {
