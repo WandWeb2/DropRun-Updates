@@ -1,0 +1,1 @@
+No more delivery windows: the scan only reads addresses, so the plan is pure route optimisation. Delivered has a 30-second Undo and waits until you've stopped for 5 seconds. DropRun learns each driveway entrance and navigates to it. New: weekly summary, suburb order, optional Avoid U-turns, Low glare theme, slow-address list. Screen stays on only while charging. Smaller download.
