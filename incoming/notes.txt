@@ -1,0 +1,1 @@
+Saved spots are stricter (sharp, fresh, near the map's pin) and there's a new Settings button, Forget saved spots, to wipe the old ones.
