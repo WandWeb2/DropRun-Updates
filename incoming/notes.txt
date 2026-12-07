@@ -1,1 +1,0 @@
-Navigation to Google Maps now sends coordinates exactly the way Google specifies, and always from the spot you saved at that address.

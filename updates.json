@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 182,
-    "versionName": "2.0.80",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.80/DropRun-2.0.80.apk",
-    "sha256": "c285122924efe5811f4b93176bb4d16f0e22f61dba0e99c54bda34c19c7f0128",
-    "notes": "No more pointless early check-ins: DropRun only asks when a drop would be 10+ minutes early, and offers a time you can actually make."
+    "versionCode": 183,
+    "versionName": "2.0.81",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.81/DropRun-2.0.81.apk",
+    "sha256": "21c924986d91ec48c5fab176ab431e3746ff97af8308af4d9ce183a4526e24d2",
+    "notes": "Navigation to Google Maps now sends coordinates exactly the way Google specifies, and always from the spot you saved at that address."
   },
   "maps": [
     {
