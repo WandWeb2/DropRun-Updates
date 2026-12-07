@@ -1,1 +1,0 @@
-Fixes Forget saved spots getting stuck on 'Finding addresses on the map'.

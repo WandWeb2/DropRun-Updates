@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 184,
-    "versionName": "2.0.82",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.82/DropRun-2.0.82.apk",
-    "sha256": "f1359eef8e0910a2d3ed2801cdbb41519e6cda2663b0a437a43ce1e19a726f37",
-    "notes": "Saved spots are stricter (sharp, fresh, near the map's pin) and there's a new Settings button, Forget saved spots, to wipe the old ones."
+    "versionCode": 185,
+    "versionName": "2.0.83",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.83/DropRun-2.0.83.apk",
+    "sha256": "2ca64fd919ecb46feac4cd695756965b9810e84caf22edbb630258773f4c7174",
+    "notes": "Fixes Forget saved spots getting stuck on 'Finding addresses on the map'."
   },
   "maps": [
     {
