@@ -125,10 +125,10 @@
     {
       "region": "act",
       "name": "Australian Capital Territory",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-act.drad.gz",
-      "built": 1794775323,
-      "sha256": "0eb443d0e01e4413cee25e7c96cae03c057acb3eb56247748b9a39c6fa4f2a2a",
-      "bytes": 1069044,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-act.drad.gz",
+      "built": 1797406549,
+      "sha256": "113a5c82ec8a1dc5783977b330b7b2af10e63e6e56bb22b16a8ee0fa91cf0a84",
+      "bytes": 1069711,
       "bbox": [
         -35.733887,
         148.805249,
@@ -139,10 +139,10 @@
     {
       "region": "nsw",
       "name": "New South Wales",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-nsw.drad.gz",
-      "built": 1794775320,
-      "sha256": "b3b65472c9c30982b6a661ae10c553958a48ce11608f2d3585cfb9f47f5f2e45",
-      "bytes": 22649875,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-nsw.drad.gz",
+      "built": 1797406546,
+      "sha256": "3d7d131b361d367f2507119a37a7ad615260ae7955dece022affb388db814ce9",
+      "bytes": 22696671,
       "bbox": [
         -37.371982,
         141.001415,
@@ -153,10 +153,10 @@
     {
       "region": "nt",
       "name": "Northern Territory",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-nt.drad.gz",
-      "built": 1794775385,
-      "sha256": "a6b5dacd3040c211d6182dc0d582b3ae994018c4984e5ab4a9cf26eaf716360c",
-      "bytes": 606005,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-nt.drad.gz",
+      "built": 1797406618,
+      "sha256": "9fbf7cbddf3db253c1062c0a3c25d4b949fd70db6a25062fe36c2542f7648b20",
+      "bytes": 606666,
       "bbox": [
         -25.931572,
         129.003358,
@@ -167,10 +167,10 @@
     {
       "region": "qld",
       "name": "Queensland",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-qld.drad.gz",
-      "built": 1794775282,
-      "sha256": "e84f76fdd87e67980e2cd36839647b97797513673a4e4457ce9f4a747500ab91",
-      "bytes": 16231996,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-qld.drad.gz",
+      "built": 1797406503,
+      "sha256": "604c1276e891b5031864278dc0c542361eebd403ff00ae6a18ef6379fa7fa61f",
+      "bytes": 16278715,
       "bbox": [
         -29.167548,
         138.035543,
@@ -181,10 +181,10 @@
     {
       "region": "sa",
       "name": "South Australia",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-sa.drad.gz",
-      "built": 1794775371,
-      "sha256": "93eae899c1f8e040d3da99c839b3e9a1c658e148517ea1ad615fa11be96769ef",
-      "bytes": 6552934,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-sa.drad.gz",
+      "built": 1797406603,
+      "sha256": "a8bd7e9b42178230ad88d87635dbdc7e03c644447b2e6c9f8ac775d4eca41a65",
+      "bytes": 6544119,
       "bbox": [
         -38.058422,
         129.003887,
@@ -195,10 +195,10 @@
     {
       "region": "tas",
       "name": "Tasmania",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-tas.drad.gz",
-      "built": 1794775362,
-      "sha256": "8cd499d09ba8777dd5fcb77b15194cdc03a5af41396c253540cd8a5817577df7",
-      "bytes": 2277547,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-tas.drad.gz",
+      "built": 1797406592,
+      "sha256": "d9c2df1d7bea81169743d9dcebea8102a28bc3a584b5ee1b6e522d7d7d979ae5",
+      "bytes": 2280980,
       "bbox": [
         -43.582998,
         143.835508,
@@ -209,10 +209,10 @@
     {
       "region": "vic",
       "name": "Victoria",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-vic.drad.gz",
-      "built": 1794775358,
-      "sha256": "b1b3702406a74431efffd13a78641c3fd9bba4894441599e2f263579d0c86ac5",
-      "bytes": 21859093,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-vic.drad.gz",
+      "built": 1797406588,
+      "sha256": "d98eb51c5fd27e2dfee1e75b6e63636cf6ff8374dffebebf52b5d58807bbec63",
+      "bytes": 21926353,
       "bbox": [
         -39.033023,
         140.963363,
@@ -223,10 +223,10 @@
     {
       "region": "wa",
       "name": "Western Australia",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-11/addr-wa.drad.gz",
-      "built": 1794775384,
-      "sha256": "2816c919e562620f456db67b773ffdb23b875c5c1055be582a072100ddd403e5",
-      "bytes": 8776957,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/addr-2026-12/addr-wa.drad.gz",
+      "built": 1797406617,
+      "sha256": "4edcd3fa5be10211446b605a78a4d214b16b58d0cfe65aac2364ff901b62eeef",
+      "bytes": 8805529,
       "bbox": [
         -35.097456,
         113.405896,
