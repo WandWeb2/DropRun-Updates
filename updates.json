@@ -11,9 +11,9 @@
     {
       "region": "act",
       "name": "Australian Capital Territory",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-act.drg.gz",
-      "built": 1797140742,
-      "sha256": "4a9598d3361e658408083aea5b28a8621fe67b2888b68403d4cf5d6133552249",
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-act.drg.gz",
+      "built": 1797706694,
+      "sha256": "7737c228f52cb8834920d0cf861d268fa8e50995a6f764a775c33aa1af2347a9",
       "bytes": 672053,
       "bbox": [
         -35.9224,
@@ -25,10 +25,10 @@
     {
       "region": "nsw",
       "name": "New South Wales",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-nsw.drg.gz",
-      "built": 1797140783,
-      "sha256": "0afd584643437ff0d15a10cf028d104708522dedc03907e2e921a3506a790c0e",
-      "bytes": 15125029,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-nsw.drg.gz",
+      "built": 1797706738,
+      "sha256": "b1c9dfc2b74d423807b121e7946bb93bf58921bb2188cf9142f0e9d001dce362",
+      "bytes": 15130110,
       "bbox": [
         -37.4824,
         140.2042,
@@ -39,10 +39,10 @@
     {
       "region": "nt",
       "name": "Northern Territory",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-nt.drg.gz",
-      "built": 1797140743,
-      "sha256": "3207e33ac00f4cacaed73acc0951caab2aa77bc00823318fab33aa035a03555d",
-      "bytes": 1270380,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-nt.drg.gz",
+      "built": 1797706693,
+      "sha256": "5e79e78fc7d4b73afa5366a91b7103faabc2ae9f506c4205bc90a5c363163422",
+      "bytes": 1270758,
       "bbox": [
         -26.2733,
         127.7484,
@@ -53,10 +53,10 @@
     {
       "region": "qld",
       "name": "Queensland",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-qld.drg.gz",
-      "built": 1797140778,
-      "sha256": "688ebd37f75e85d39ecc7659b5d3469367ce4352110c818647fee7e2182abd2a",
-      "bytes": 11470739,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-qld.drg.gz",
+      "built": 1797706730,
+      "sha256": "ffb2c700dd631ef70575d3d912af47e2e444351d4deeca051ebd0ef5b9d61795",
+      "bytes": 11472522,
       "bbox": [
         -29.6477,
         136.2472,
@@ -67,10 +67,10 @@
     {
       "region": "sa",
       "name": "South Australia",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-sa.drg.gz",
-      "built": 1797140752,
-      "sha256": "ded5c486cbcb44d636f71b8cdf336d1bf058df59e300bdae42c6d2602c985f85",
-      "bytes": 5079718,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-sa.drg.gz",
+      "built": 1797706703,
+      "sha256": "f78d70b26ec05b289849073488d677474024bf45ad81c1392860827c08500aec",
+      "bytes": 5081520,
       "bbox": [
         -38.0591,
         128.89,
@@ -81,10 +81,10 @@
     {
       "region": "tas",
       "name": "Tasmania",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-tas.drg.gz",
-      "built": 1797140746,
-      "sha256": "3428d0b12d75e5783ba1894c27bbf93d7e1709acd808a98de4a864e642d566c7",
-      "bytes": 1707320,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-tas.drg.gz",
+      "built": 1797706697,
+      "sha256": "6f754cb8a0163fa0da93cb933a1ce0b2f56b0c520736446dea616f0fd53f39a8",
+      "bytes": 1709294,
       "bbox": [
         -43.5882,
         144.6143,
@@ -95,10 +95,10 @@
     {
       "region": "vic",
       "name": "Victoria",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-vic.drg.gz",
-      "built": 1797140784,
-      "sha256": "75bc373d9a5f0b23170021a7dc9ecdf283f4cd3bfa12f1af0f9d2cf333dc932b",
-      "bytes": 12423064,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-vic.drg.gz",
+      "built": 1797706738,
+      "sha256": "f98ec3fd628ab152a7874539f5a7f706da31237e44dbe0d0f623e899348bf5d2",
+      "bytes": 12427475,
       "bbox": [
         -39.0338,
         140.6595,
@@ -109,10 +109,10 @@
     {
       "region": "wa",
       "name": "Western Australia",
-      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-13/roads-wa.drg.gz",
-      "built": 1797140765,
-      "sha256": "12fff5109bb3c7e594b7f312a6dad1081f6cc81f8f896043510a70ccea8760d5",
-      "bytes": 7204018,
+      "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/maps-2026-12-19/roads-wa.drg.gz",
+      "built": 1797706723,
+      "sha256": "bcf5a81f09e08ee0846312b8305c3acee8d2148bdf70926d2842bb6c7d274550",
+      "bytes": 7208330,
       "bbox": [
         -35.1201,
         113.3763,
