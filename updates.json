@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 190,
-    "versionName": "2.0.88",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.88/DropRun-2.0.88.apk",
-    "sha256": "e1e0495d241730ae3fe3f1025134fa55653e1ae068364666f19a3eea41192474",
-    "notes": "Sheet order now stays put when you tap navigate, deliver or take a break. An address DropRun doesn't know is still sent to Maps, with a spoken heads-up."
+    "versionCode": 191,
+    "versionName": "2.0.89",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.89/DropRun-2.0.89.apk",
+    "sha256": "1e69684b056c12eb0f9f1c137e866b7b5433a0b22a8f5df0024cb98d36dd8bfe",
+    "notes": "Weather checked every 5 minutes at your location, with a high wind warning (winds 40+ km/h, gusts 60+), the forecast at your next drops, and official Bureau of Meteorology warnings. New Settings toggle for spoken wind warnings."
   },
   "maps": [
     {
