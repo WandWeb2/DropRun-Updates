@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 191,
-    "versionName": "2.0.89",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.89/DropRun-2.0.89.apk",
-    "sha256": "1e69684b056c12eb0f9f1c137e866b7b5433a0b22a8f5df0024cb98d36dd8bfe",
-    "notes": "Weather checked every 5 minutes at your location, with a high wind warning (winds 40+ km/h, gusts 60+), the forecast at your next drops, and official Bureau of Meteorology warnings. New Settings toggle for spoken wind warnings."
+    "versionCode": 192,
+    "versionName": "2.0.90",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.90/DropRun-2.0.90.apk",
+    "sha256": "aaf1eaffb4143435a18bcb65ddbadea5c1822894416715661ae468a17b33660e",
+    "notes": "Fixes the run being put out of sheet order after you tap Skip optimisation. Runs already started that way are put back in sheet order."
   },
   "maps": [
     {
