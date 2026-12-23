@@ -1,0 +1,1 @@
+Weather checked every 5 minutes at your location, with a high wind warning (winds 40+ km/h, gusts 60+), the forecast at your next drops, and official Bureau of Meteorology warnings. New Settings toggle for spoken wind warnings.
