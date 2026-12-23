@@ -1,0 +1,1 @@
+Fixes the run being put out of sheet order after you tap Skip optimisation. Runs already started that way are put back in sheet order.
