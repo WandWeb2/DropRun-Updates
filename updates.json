@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 189,
-    "versionName": "2.0.87",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.87/DropRun-2.0.87.apk",
-    "sha256": "fbb3ec65ee9508dd70ffb1947ae227f31e410b473cabf5016e753ba82c31809b",
-    "notes": "No more delivery windows: the scan only reads addresses, so the plan is pure route optimisation. Delivered has a 30-second Undo and waits until you've stopped for 5 seconds. DropRun learns each driveway entrance and navigates to it. New: weekly summary, suburb order, optional Avoid U-turns, Low glare theme, slow-address list. Screen stays on only while charging. Smaller download."
+    "versionCode": 190,
+    "versionName": "2.0.88",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.88/DropRun-2.0.88.apk",
+    "sha256": "e1e0495d241730ae3fe3f1025134fa55653e1ae068364666f19a3eea41192474",
+    "notes": "Sheet order now stays put when you tap navigate, deliver or take a break. An address DropRun doesn't know is still sent to Maps, with a spoken heads-up."
   },
   "maps": [
     {

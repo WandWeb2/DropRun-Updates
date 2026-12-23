@@ -1,1 +1,0 @@
-Sheet order now stays put when you tap navigate, deliver or take a break. An address DropRun doesn't know is still sent to Maps, with a spoken heads-up.
