@@ -51,7 +51,7 @@ def hav(a, b, c, d):
 class Ways(osmium.SimpleHandler):
     def __init__(self):
         super().__init__()
-        self.ways = []      # (node ids list, coords list, speed m/s, oneway)
+        self.ways = []      # (node ids list, coords list, speed m/s, oneway, street name)
         self.use = {}
     def way(self, w):
         t = w.tags
@@ -70,7 +70,8 @@ class Ways(osmium.SimpleHandler):
         if len(nodes) < 2: return
         ow = t.get("oneway", "")
         oneway = 1 if ow in ("yes", "true", "1") or t.get("junction") in ("roundabout", "circular") or (hw == "motorway" and ow != "no") else (-1 if ow == "-1" else 0)
-        self.ways.append(([n[0] for n in nodes], [(n[1], n[2]) for n in nodes], speed_of(t) / 3.6, oneway))
+        name = (t.get("name") or "").strip().upper()
+        self.ways.append(([n[0] for n in nodes], [(n[1], n[2]) for n in nodes], speed_of(t) / 3.6, oneway, name))
         for n in nodes:
             self.use[n[0]] = self.use.get(n[0], 0) + 1
 
@@ -88,8 +89,12 @@ def main(src, dst):
             i = len(lat); index[nid] = i; lat.append(la); lon.append(lo)
         return i
 
-    eu, ev, et = [], [], []
-    for ids, coords, mps, oneway in h.ways:
+    eu, ev, et, en = [], [], [], []   # en: street name id per segment (0 = unnamed)
+    names = [""]; name_id = {"": 0}
+    for ids, coords, mps, oneway, name in h.ways:
+        nid = name_id.get(name)
+        if nid is None:
+            nid = len(names); name_id[name] = nid; names.append(name)
         last = 0
         acc = 0.0
         for k in range(1, len(ids)):
@@ -98,13 +103,13 @@ def main(src, dst):
             if end or h.use[ids[k]] > 1 or acc >= SPACING:
                 a = idx(ids[last], *coords[last]); b = idx(ids[k], *coords[k])
                 secs = acc / mps
-                if oneway >= 0: eu.append(a); ev.append(b); et.append(secs)
-                if oneway <= 0: eu.append(b); ev.append(a); et.append(secs)
+                if oneway >= 0: eu.append(a); ev.append(b); et.append(secs); en.append(nid)
+                if oneway <= 0: eu.append(b); ev.append(a); et.append(secs); en.append(nid)
                 last = k; acc = 0.0
         # (ways that loop back on themselves are fine: the edge list just has a cycle)
     del h
     n = len(lat)
-    eu = np.array(eu, dtype=np.int64); ev = np.array(ev, dtype=np.int64); et = np.array(et)
+    eu = np.array(eu, dtype=np.int64); ev = np.array(ev, dtype=np.int64); et = np.array(et); en = np.array(en, dtype=np.int64)
     print(f"{n} points, {len(eu)} road segments", flush=True)
 
     # Keep only the main connected network so every address snaps to a reachable road.
@@ -123,24 +128,37 @@ def main(src, dst):
     keep = roots == main_root
     newid = -np.ones(n, dtype=np.int64); newid[keep] = np.arange(keep.sum())
     m = keep[eu] & keep[ev]
-    eu, ev, et = newid[eu[m]], newid[ev[m]], et[m]
+    eu, ev, et, en = newid[eu[m]], newid[ev[m]], et[m], en[m]
     lat = np.array(lat)[keep]; lon = np.array(lon)[keep]
     n = len(lat)
 
     order = np.argsort(eu, kind="stable")
-    eu, ev, et = eu[order], ev[order], et[order]
+    eu, ev, et, en = eu[order], ev[order], et[order], en[order]
     first = np.zeros(n + 1, dtype=np.int32)
     np.add.at(first, eu + 1, 1)
     first = np.cumsum(first).astype(np.int32)
     tenths = np.clip(np.round(et * 10), 1, 65535).astype("<u2")
+    # Street names: the most-used 65534 get an id (1..), the rest read as unnamed. Matching a house to its own street needs these.
+    used = np.bincount(en, minlength=len(names))
+    top = [i for i in np.argsort(-used, kind="stable") if i != 0 and used[i] > 0][:65534]
+    remap = np.zeros(len(names), dtype=np.int64)
+    for new, old in enumerate(top, start=1): remap[old] = new
+    en16 = remap[en].astype("<u2")
+    name_list = [names[i] for i in top]
 
     with gzip.open(dst, "wb", compresslevel=9) as f:
-        f.write(b"DRRG" + struct.pack("<iiiq", 1, n, len(ev), int(time.time())))
+        f.write(b"DRRG" + struct.pack("<iiiq", 2, n, len(ev), int(time.time())))
         f.write(np.round(lat * 1e6).astype("<i4").tobytes())
         f.write(np.round(lon * 1e6).astype("<i4").tobytes())
         f.write(first.astype("<i4").tobytes())
         f.write(ev.astype("<i4").tobytes())
         f.write(tenths.tobytes())
+        # v2: street name id per segment, then the names (count, then length-prefixed UTF-8).
+        f.write(en16.tobytes())
+        f.write(struct.pack("<i", len(name_list)))
+        for nm in name_list:
+            b = nm.encode("utf-8")[:65535]
+            f.write(struct.pack("<H", len(b)) + b)
     import hashlib, json
     sha = hashlib.sha256(open(dst, "rb").read()).hexdigest()
     built = int(time.time())
