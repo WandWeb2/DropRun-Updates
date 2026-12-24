@@ -1,0 +1,1 @@
+Street names now cover every street in Queensland (some short rural streets had none), so navigation finds the road a house is on. A house that isn't exactly in the address list goes to the road spot between its neighbours' numbers, opened in Maps as a labelled pin to check before you tap Start. Tap the version number to see this list.
