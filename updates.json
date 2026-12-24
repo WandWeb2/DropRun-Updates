@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 194,
-    "versionName": "2.0.92",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.92/DropRun-2.0.92.apk",
-    "sha256": "468dc237529f84b6671a08a5189575e71db1507fd4539e296ba16ebe2be794b2",
-    "notes": "Navigation for a house you haven't been to now goes to the point on that address's own street nearest the house, instead of letting Maps guess (fixes the wrong spot and the whole-street 11-24 problem). Setting: Navigate to the road by the house. Street names arrive with the next road map update."
+    "versionCode": 195,
+    "versionName": "2.0.93",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.93/DropRun-2.0.93.apk",
+    "sha256": "ac4e4d4426529f378ac00202fb34e584deedd528d0aca0b66a23be5ee2b5b6af",
+    "notes": "Street names now cover every street in Queensland (some short rural streets had none), so navigation finds the road a house is on. A house that isn't exactly in the address list goes to the road spot between its neighbours' numbers, opened in Maps as a labelled pin to check before you tap Start. Tap the version number to see this list."
   },
   "maps": [
     {
