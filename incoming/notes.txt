@@ -1,0 +1,1 @@
+Navigation for a house you haven't been to now goes to the point on that address's own street nearest the house, instead of letting Maps guess (fixes the wrong spot and the whole-street 11-24 problem). Setting: Navigate to the road by the house. Street names arrive with the next road map update.
