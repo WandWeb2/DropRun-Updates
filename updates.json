@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 193,
-    "versionName": "2.0.91",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.91/DropRun-2.0.91.apk",
-    "sha256": "47ac63c02461983f09d1afccc3f676dca725859606318de0a1b1db3cd66c3fd8",
-    "notes": "Share cards no longer show the delivery-window percentage. In the Logbook you can now tick several runs and share them as one picture with total hours, km and drops and all the routes on one map."
+    "versionCode": 194,
+    "versionName": "2.0.92",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.92/DropRun-2.0.92.apk",
+    "sha256": "468dc237529f84b6671a08a5189575e71db1507fd4539e296ba16ebe2be794b2",
+    "notes": "Navigation for a house you haven't been to now goes to the point on that address's own street nearest the house, instead of letting Maps guess (fixes the wrong spot and the whole-street 11-24 problem). Setting: Navigate to the road by the house. Street names arrive with the next road map update."
   },
   "maps": [
     {
