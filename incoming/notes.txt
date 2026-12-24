@@ -1,1 +1,0 @@
-Share cards no longer show the delivery-window percentage. In the Logbook you can now tick several runs and share them as one picture with total hours, km and drops and all the routes on one map.

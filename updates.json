@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 192,
-    "versionName": "2.0.90",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.90/DropRun-2.0.90.apk",
-    "sha256": "aaf1eaffb4143435a18bcb65ddbadea5c1822894416715661ae468a17b33660e",
-    "notes": "Fixes the run being put out of sheet order after you tap Skip optimisation. Runs already started that way are put back in sheet order."
+    "versionCode": 193,
+    "versionName": "2.0.91",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.91/DropRun-2.0.91.apk",
+    "sha256": "47ac63c02461983f09d1afccc3f676dca725859606318de0a1b1db3cd66c3fd8",
+    "notes": "Share cards no longer show the delivery-window percentage. In the Logbook you can now tick several runs and share them as one picture with total hours, km and drops and all the routes on one map."
   },
   "maps": [
     {
