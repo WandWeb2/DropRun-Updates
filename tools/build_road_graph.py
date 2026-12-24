@@ -138,23 +138,24 @@ def main(src, dst):
     np.add.at(first, eu + 1, 1)
     first = np.cumsum(first).astype(np.int32)
     tenths = np.clip(np.round(et * 10), 1, 65535).astype("<u2")
-    # Street names: the most-used 65534 get an id (1..), the rest read as unnamed. Matching a house to its own street needs these.
+    # Street names: every name that is used gets an id (1..), 0 = unnamed. 32-bit ids: Queensland has far more than 65,534 names,
+    # and the short rural roads are exactly the ones that would be dropped by a 16-bit table.
     used = np.bincount(en, minlength=len(names))
-    top = [i for i in np.argsort(-used, kind="stable") if i != 0 and used[i] > 0][:65534]
+    keep_ids = [i for i in range(1, len(names)) if used[i] > 0]
     remap = np.zeros(len(names), dtype=np.int64)
-    for new, old in enumerate(top, start=1): remap[old] = new
-    en16 = remap[en].astype("<u2")
-    name_list = [names[i] for i in top]
+    for new, old in enumerate(keep_ids, start=1): remap[old] = new
+    en32 = remap[en].astype("<u4")
+    name_list = [names[i] for i in keep_ids]
 
     with gzip.open(dst, "wb", compresslevel=9) as f:
-        f.write(b"DRRG" + struct.pack("<iiiq", 2, n, len(ev), int(time.time())))
+        f.write(b"DRRG" + struct.pack("<iiiq", 3, n, len(ev), int(time.time())))
         f.write(np.round(lat * 1e6).astype("<i4").tobytes())
         f.write(np.round(lon * 1e6).astype("<i4").tobytes())
         f.write(first.astype("<i4").tobytes())
         f.write(ev.astype("<i4").tobytes())
         f.write(tenths.tobytes())
-        # v2: street name id per segment, then the names (count, then length-prefixed UTF-8).
-        f.write(en16.tobytes())
+        # v3: street name id (32-bit) per segment, then the names (count, then length-prefixed UTF-8).
+        f.write(en32.tobytes())
         f.write(struct.pack("<i", len(name_list)))
         for nm in name_list:
             b = nm.encode("utf-8")[:65535]
