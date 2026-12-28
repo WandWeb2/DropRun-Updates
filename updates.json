@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 195,
-    "versionName": "2.0.93",
-    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.93/DropRun-2.0.93.apk",
-    "sha256": "ac4e4d4426529f378ac00202fb34e584deedd528d0aca0b66a23be5ee2b5b6af",
-    "notes": "Street names now cover every street in Queensland (some short rural streets had none), so navigation finds the road a house is on. A house that isn't exactly in the address list goes to the road spot between its neighbours' numbers, opened in Maps as a labelled pin to check before you tap Start. Tap the version number to see this list."
+    "versionCode": 196,
+    "versionName": "2.0.94",
+    "url": "https://github.com/WandWeb2/DropRun-Updates/releases/download/app-2.0.94/DropRun-2.0.94.apk",
+    "sha256": "aaeee109d556a9a9a415dfddfb54f988c8a99502312b8aa24b1005896f501ab9",
+    "notes": "Fixed a delivery note that wraps over several lines being read as a stop: \"30. Do not drive into arbor 28 off Neerdie Road...\" became stop 4 and was sent to Maps. Only text that starts like an address (a house number first) now sets the address column or starts a stop. Re-scan a sheet that already has a bad stop."
   },
   "maps": [
     {
