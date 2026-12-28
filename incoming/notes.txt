@@ -1,0 +1,1 @@
+Fixed a delivery note that wraps over several lines being read as a stop: "30. Do not drive into arbor 28 off Neerdie Road..." became stop 4 and was sent to Maps. Only text that starts like an address (a house number first) now sets the address column or starts a stop. Re-scan a sheet that already has a bad stop.
